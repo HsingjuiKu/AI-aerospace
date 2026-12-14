@@ -1,0 +1,10 @@
+name = "Question4"
+version = "0.1.0"
+defaultTargets = ["question4"]
+
+[[lean_lib]]
+name = "Observation"
+
+[[lean_exe]]
+name = "question4"
+root = "Main"

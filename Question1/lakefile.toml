@@ -1,0 +1,10 @@
+name = "Question1"
+version = "0.1.0"
+defaultTargets = ["question1"]
+
+[[lean_lib]]
+name = "Ascent"
+
+[[lean_exe]]
+name = "question1"
+root = "Main"

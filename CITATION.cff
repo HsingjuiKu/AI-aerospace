@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: >-
+  Please cite this software when using the Lean code or reproducing an
+  experiment. Cite the accompanying technical report for the mathematical
+  methods and competition results.
+type: software
+title: "AI + Aerospace"
+authors:
+  - name: "HippaLove Team"
+version: "0.1.0"
+license: MIT
+abstract: >-
+  Two Lean 4 projects study the local geometry of orbital ascent and the
+  flexibility of optimal observation schedules. The software includes
+  machine-checked proofs, numerical experiments and archived input data.
+keywords:
+  - Lean 4
+  - orbital ascent
+  - observation scheduling
+  - constrained optimization
+  - formal verification
+references:
+  - type: report
+    title: "Feasible Geometry in Orbital Ascent and Optical Observation Scheduling"
+    authors:
+      - name: "HippaLove Team"
+    institution:
+      name: "HippaLove Research"
+    year: 2026
+    month: 12
